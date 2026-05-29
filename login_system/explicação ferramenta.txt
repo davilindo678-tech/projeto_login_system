@@ -1,0 +1,7 @@
+node.js permite usar javascript fora do navegador 
+npm é o gerencidador de pacotes do node.js
+Docker criar um ambiente padronizado para rodar os sistemas 
+npm init -y inicia gerar o arquivo package.json 
+express criar rotas com servidor htpp
+jsonwebtoken gera o token da seção apos o login   
+no demon reinicia o servidor quando faço alteração no meu codigo 
